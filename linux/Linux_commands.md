@@ -315,3 +315,7 @@ git clone git@github.com:owner/repo.git
 ssh -L 8125:localhost:8125 server
 
 在本地localhost访问服务器的localhost
+
+### scp
+
+scp /本地/文件 用户名@域名:/远程/**绝对路径**/
