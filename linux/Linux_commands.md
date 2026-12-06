@@ -205,9 +205,10 @@ git commit -m "xxx"
 这两步做完后依然在本地
 
 绑定远程仓库
+
 git remote add origin xxx.git
 
-
+git remote -v 验证是否绑定成功
 
 git push -u origin main 第一次-u，意为--set-upstream，相当于记住，后面直接git push即可
 
